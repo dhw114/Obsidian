@@ -1,0 +1,9 @@
+{
+  "remoteURL": "https://github.com/dhw114/Obsidian.git",
+  "gitLocation": "",
+  "syncinterval": 0,
+  "isSyncOnLoad": false,
+  "checkStatusOnLoad": true,
+  "noticeLevel": "ALL",
+  "showSyncSuccessNotice": true
+}
